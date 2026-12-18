@@ -1,0 +1,19 @@
+ALERTE TROTTOIR — toutes les rues de Tunisie, sans Internet
+===========================================================
+
+1) Mettez sur votre site (https), tous ensemble, à la même place :
+     index.html  sw.js  manifest.json  icon.svg  rues-index.json  et le dossier rues/ (20 fichiers)
+
+2) Sur le téléphone, en Wi-Fi, ouvrez la page et appuyez sur le bouton vert « 📥 Télécharger les rues ».
+   Laissez la page ouverte 5 à 10 minutes. Les rues les plus proches de vous se chargent en premier,
+   puis le reste de la Tunisie. La voix annonce l'avancement, puis « Toutes les rues de Tunisie sont enregistrées ».
+   Si la connexion coupe, appuyez de nouveau sur le bouton : ça reprend où ça s'était arrêté.
+
+3) Menu du navigateur → « Ajouter à l'écran d'accueil ». Ensuite : plus besoin d'Internet.
+
+Place utilisée dans le téléphone : environ 200 Mo.
+Mise à jour de la carte : refaire les morceaux avec
+   python convertir_tunisie.py tunisia-latest.osm.pbf --morceaux
+et remplacer rues-index.json + le dossier rues/ sur le site.
+
+Données : © les contributeurs d'OpenStreetMap (licence ODbL).

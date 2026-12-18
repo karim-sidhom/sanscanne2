@@ -1,0 +1,188 @@
+{
+ "format": "safe-rues-index",
+ "version": "20261218184736",
+ "date": "2026-12-18",
+ "source": "© OpenStreetMap contributors (ODbL) — Geofabrik",
+ "files": [
+  {
+   "f": "rues/rues-01.json",
+   "mo": 5.8,
+   "zones": 82020,
+   "centre": [
+    32.14,
+    9.73
+   ]
+  },
+  {
+   "f": "rues/rues-02.json",
+   "mo": 5.9,
+   "zones": 50689,
+   "centre": [
+    33.266,
+    10.594
+   ]
+  },
+  {
+   "f": "rues/rues-03.json",
+   "mo": 5.7,
+   "zones": 42868,
+   "centre": [
+    33.554,
+    9.232
+   ]
+  },
+  {
+   "f": "rues/rues-04.json",
+   "mo": 5.9,
+   "zones": 38394,
+   "centre": [
+    33.955,
+    8.886
+   ]
+  },
+  {
+   "f": "rues/rues-05.json",
+   "mo": 5.5,
+   "zones": 51862,
+   "centre": [
+    34.398,
+    9.0
+   ]
+  },
+  {
+   "f": "rues/rues-06.json",
+   "mo": 5.7,
+   "zones": 39171,
+   "centre": [
+    34.688,
+    10.562
+   ]
+  },
+  {
+   "f": "rues/rues-07.json",
+   "mo": 5.7,
+   "zones": 47229,
+   "centre": [
+    34.875,
+    9.75
+   ]
+  },
+  {
+   "f": "rues/rues-08.json",
+   "mo": 5.6,
+   "zones": 48297,
+   "centre": [
+    35.057,
+    9.011
+   ]
+  },
+  {
+   "f": "rues/rues-09.json",
+   "mo": 5.1,
+   "zones": 36848,
+   "centre": [
+    35.208,
+    10.833
+   ]
+  },
+  {
+   "f": "rues/rues-10.json",
+   "mo": 5.9,
+   "zones": 48953,
+   "centre": [
+    35.375,
+    9.625
+   ]
+  },
+  {
+   "f": "rues/rues-11.json",
+   "mo": 4.9,
+   "zones": 41361,
+   "centre": [
+    35.6,
+    9.275
+   ]
+  },
+  {
+   "f": "rues/rues-12.json",
+   "mo": 5.7,
+   "zones": 23857,
+   "centre": [
+    35.75,
+    10.875
+   ]
+  },
+  {
+   "f": "rues/rues-13.json",
+   "mo": 5.4,
+   "zones": 46385,
+   "centre": [
+    35.933,
+    9.106
+   ]
+  },
+  {
+   "f": "rues/rues-14.json",
+   "mo": 5.3,
+   "zones": 39028,
+   "centre": [
+    36.2,
+    10.1
+   ]
+  },
+  {
+   "f": "rues/rues-15.json",
+   "mo": 5.7,
+   "zones": 45238,
+   "centre": [
+    36.438,
+    8.938
+   ]
+  },
+  {
+   "f": "rues/rues-16.json",
+   "mo": 4.7,
+   "zones": 33581,
+   "centre": [
+    36.625,
+    9.5
+   ]
+  },
+  {
+   "f": "rues/rues-17.json",
+   "mo": 4.9,
+   "zones": 32754,
+   "centre": [
+    36.75,
+    10.75
+   ]
+  },
+  {
+   "f": "rues/rues-18.json",
+   "mo": 5.9,
+   "zones": 19190,
+   "centre": [
+    36.875,
+    10.125
+   ]
+  },
+  {
+   "f": "rues/rues-19.json",
+   "mo": 5.9,
+   "zones": 42872,
+   "centre": [
+    37.01,
+    9.337
+   ]
+  },
+  {
+   "f": "rues/rues-20.json",
+   "mo": 0.8,
+   "zones": 4420,
+   "centre": [
+    37.339,
+    9.982
+   ]
+  }
+ ]
+}

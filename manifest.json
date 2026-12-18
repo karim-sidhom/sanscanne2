@@ -1,0 +1,14 @@
+{
+  "name": "Alerte trottoir",
+  "short_name": "Trottoir",
+  "description": "Alerte sonore trottoir / chaussée avec le GPS du téléphone, sans Internet",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1a6e",
+  "theme_color": "#0d1a6e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
