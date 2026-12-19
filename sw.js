@@ -2,7 +2,7 @@
    - la page est gardée en mémoire (réseau d'abord, mémoire si pas d'Internet)
    - les fonds de carte déjà affichés sont gardés (au plus MAX_TILES tuiles)
    - rues.json et les serveurs OpenStreetMap passent directement (les rues sont dans IndexedDB) */
-const APP = 'trottoir-app-v12';
+const APP = 'trottoir-app-v15';
 const TILES = 'trottoir-tuiles-v1';
 const MAX_TILES = 4000;
 const SHELL = ['./', './index.html', './manifest.json', './icon.svg'];
@@ -48,7 +48,7 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  if (u.origin === self.location.origin && !/rues[^/]*\.json$/.test(u.pathname)) {
+  if (u.origin === self.location.origin && !/(rues[^/]*\.json|\.apk)$/.test(u.pathname)) {
     e.respondWith(
       fetch(r).then((res) => {
         if (res.ok) caches.open(APP).then((c) => c.put(r, res.clone()));

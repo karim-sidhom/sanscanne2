@@ -982,6 +982,14 @@ window.GpsModel = {
     }).catch(function(){ /* hors ligne : on garde ce qui est déjà dans le téléphone */ });
   }
   setTimeout(loadPack,2500);   /* petit délai : laisse le GPS trouver la position pour charger d'abord le morceau le plus proche */
+  /* 📲 gros bouton : télécharger l'application Android (fichier Canne-blanche.apk placé à côté de cette page) — caché dans l'APK lui-même */
+  if(!window.Capacitor){
+    var apk=document.createElement('a'); apk.id='safeApk'; apk.href='Canne-blanche.apk'; apk.setAttribute('download','Canne-blanche.apk');
+    apk.textContent='📲 Télécharger l\'application Android (APK)'; apk.setAttribute('aria-label','Télécharger l\'application Android Canne blanche');
+    apk.style.cssText='position:fixed;left:50%;transform:translateX(-50%);bottom:calc(46px + env(safe-area-inset-bottom));z-index:3700;display:block;padding:14px 22px;border-radius:30px;background:linear-gradient(135deg,#00c853,#009624);color:#fff;font:800 17px system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 16px rgba(0,0,0,.45);border:2px solid #fff;white-space:nowrap;max-width:calc(100vw - 24px);overflow:hidden;text-overflow:ellipsis';
+    apk.onclick=function(){ say('📲 Téléchargement de l\'application… Ouvrez ensuite le fichier Canne-blanche.apk pour l\'installer',8000); speak('Téléchargement de l\'application. Ouvrez ensuite le fichier pour l\'installer.'); };
+    document.body.appendChild(apk);
+  }
   var lb=document.createElement('button'); lb.id='safeLoc'; lb.type='button'; lb.textContent='📍'; lb.title='Ma position / موقعي'; lb.setAttribute('aria-label','Centrer la carte sur ma position');
   btn.parentNode.insertBefore(lb,btn.nextSibling);
   lb.onclick=function(){ startGeo(); if(!me){ say('📍 Position GPS pas encore trouvée — autorisez la localisation et attendez',4000); speak('Position pas encore trouvée'); return; }
@@ -997,7 +1005,7 @@ window.GpsModel = {
   var toast=document.createElement('div');
   toast.style.cssText='position:fixed;left:50%;transform:translateX(-50%);top:calc(110px + env(safe-area-inset-top));z-index:3600;background:#0d1a6eF2;color:#fff;border:1px solid #d4af37;border-radius:12px;padding:8px 14px;font-size:13px;max-width:calc(100vw - 32px);text-align:center;display:none';
   document.body.appendChild(toast); var tt=null;
-  var lastMsg='', V='v14';
+  var lastMsg='', V='v15';
   var info_=document.createElement('div'); info_.id='safeInfo';
   info_.style.cssText='position:fixed;left:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:3600;background:#000c;color:#fff;font:700 12px system-ui,sans-serif;padding:6px 10px;border-radius:10px;pointer-events:none;max-width:70vw';
   document.body.appendChild(info_);

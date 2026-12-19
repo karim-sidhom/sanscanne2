@@ -2,7 +2,8 @@ ALERTE TROTTOIR — toutes les rues de Tunisie, sans Internet
 ===========================================================
 
 1) Mettez sur votre site (https), tous ensemble, à la même place :
-     index.html  sw.js  manifest.json  icon.svg  rues-index.json  et le dossier rues/ (20 fichiers)
+     index.html  sw.js  manifest.json  icon.svg  rues-index.json  Canne-blanche.apk  et le dossier rues/ (20 fichiers)
+   Le gros bouton vert « 📲 Télécharger l'application Android (APK) » en bas de la page donne Canne-blanche.apk.
 
 2) Sur le téléphone, en Wi-Fi, ouvrez la page et appuyez sur le bouton vert « 📥 Télécharger les rues ».
    Laissez la page ouverte 5 à 10 minutes. Les rues les plus proches de vous se chargent en premier,
